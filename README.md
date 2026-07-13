@@ -31,4 +31,3 @@ This project analyzes retail sales data to track performance across key metrics 
 3. Run `SQL_Queries.txt` in SSMS for data transformation.
 4. Explore `Insights_Document.pdf` for key takeaways.
 
->**Acknowledgment:** This project was rebuilt from scratch for educational purposes, based on and inspired by the original *Retail Sales Performance Dashboard* by Shivam Siddhu.
