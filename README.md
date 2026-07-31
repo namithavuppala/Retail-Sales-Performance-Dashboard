@@ -25,9 +25,5 @@ This project analyzes retail sales data to track performance across key metrics 
 - **Seasonal trends** impact sales volume significantly.
 - **Customer behavior** insights help in marketing strategies.
 
-## How to Use This Project
-1. Open `Retail_Sales_Dashboard.pbix` in Power BI.
-2. Connect to `Retail_Sales_Data.xlsx` if needed.
-3. Run `SQL_Queries.txt` in SSMS for data transformation.
-4. Explore `Insights_Document.pdf` for key takeaways.
+
 
